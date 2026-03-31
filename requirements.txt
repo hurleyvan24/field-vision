@@ -1,0 +1,8 @@
+# field-vision dependencies
+# Install PyTorch first — see CLAUDE.md for platform-specific instructions
+
+ultralytics>=8.0        # YOLOv8 + ByteTrack
+opencv-python>=4.8
+numpy>=1.24
+PyQt6>=6.5
+filterpy>=1.4           # Kalman filter for virtual camera smoother
